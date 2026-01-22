@@ -1,0 +1,15 @@
+/* Selects all h1 elements */
+h1 {
+    color: blue; /* Sets the text color to blue */
+    font-family: verdana, sans-serif; /* Sets the font */
+    font-size: 250%; /* Makes the text larger */
+}
+
+/* Selects all p (paragraph) elements */
+p {
+    color: red; /* Sets the text color to red */
+    font-family: courier, monospace; /* Sets the font */
+    font-size: 120%; /* Makes the text slightly larger */
+    border: 1px solid black; /* Adds a thin black border */
+    padding: 10px; /* Adds space inside the border */
+}
